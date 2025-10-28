@@ -1,23 +1,24 @@
-# Multi-stage Dockerfile untuk LintasKode Backend
-FROM node:20-alpine AS base
+# Dockerfile untuk LintasKode Backend dengan pnpm
 
-# Install dependencies untuk Prisma
-RUN apk add --no-cache openssl libc6-compat
+FROM node:20-alpine
+
+# Install pnpm
+RUN npm install -g pnpm
 
 WORKDIR /app
 
-# Copy package files
-COPY package*.json ./
+# Copy package files dan prisma schema
+COPY package.json pnpm-lock.yaml ./
 COPY prisma ./prisma/
 
-# Install dependencies
-RUN npm ci --only=production && npm cache clean --force
+# Install all dependencies (including devDependencies untuk Prisma)
+RUN pnpm install --frozen-lockfile
 
 # Copy application code
-COPY . .
+COPY index.js ./
 
-# Generate Prisma Client
-RUN npx prisma generate
+# Generate Prisma client
+RUN pnpm prisma:generate
 
 # Expose port
 EXPOSE 3000
@@ -26,6 +27,5 @@ EXPOSE 3000
 HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
   CMD node -e "require('http').get('http://localhost:3000/health', (r) => {process.exit(r.statusCode === 200 ? 0 : 1)})"
 
-# Start application
-CMD ["sh", "-c", "npx prisma migrate deploy && node index.js"]
-
+# Start application with migration
+CMD ["sh", "-c", "pnpm prisma:deploy && pnpm start"]

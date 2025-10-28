@@ -12,28 +12,23 @@ datasource db {
 
 model ClickEvent {
   id        String   @id @default(cuid())
-  jobId     String   // ID dari job posting
-  jobName   String   // Nama dari job posting
-  // Timestamps
-  createdAt DateTime @default(now())
+  jobId     String   @map("job_id")
+  jobName   String   @map("job_name")
+  createdAt DateTime @default(now()) @map("created_at")
   
-  @@index([jobId]) // Index untuk query cepat per job
-  @@index([createdAt]) // Index untuk time-based queries
+  @@index([jobId])
+  @@index([createdAt])
   @@map("click_events")
 }
 
 model JobAnalytics {
   id            String   @id @default(cuid())
-  jobId         String   @unique
-  
-  // Analytics counters
-  totalClicks   Int      @default(0)
-  uniqueUsers   Int      @default(0)
-  
-  // Timestamps
-  lastClickAt   DateTime?
-  createdAt     DateTime @default(now())
-  updatedAt     DateTime @updatedAt
+  jobId         String   @unique @map("job_id")
+  totalClicks   Int      @default(0) @map("total_clicks")
+  uniqueUsers   Int      @default(0) @map("unique_users")
+  lastClickAt   DateTime? @map("last_click_at")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
   
   @@map("job_analytics")
 }
