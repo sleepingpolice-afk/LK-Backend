@@ -1,0 +1,122 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql" // Using PostgreSQL as an example. You can use MySQL, SQLite, etc.
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id                      String    @id @default(uuid())
+  email                   String    @unique @db.VarChar(100)
+  password_hash           String    @db.Text
+  nameForVerification     String?   @db.VarChar(100) // Temporary field for username
+  isAdmin                 Boolean   @default(false)
+  emailVerified           Boolean   @default(false)
+  createdAt               DateTime  @default(now()) @map("created_at")
+
+  // --- Relations ---
+  // A user has one profile
+  profile                 UserProfile?
+  // A user can apply for many jobs
+  applications            UserApplication[]
+  // A user has verification tokens
+  emailVerificationTokens EmailVerificationToken[]
+  // A user has password reset tokens
+  passwordResets          PasswordReset[]
+
+  @@map("users")
+}
+
+model UserProfile {
+  id        String    @id @default(uuid())
+  username  String    @unique @db.VarChar(50)
+  bio       String?   @db.Text
+  location  String?   @db.VarChar(100)
+  updatedAt DateTime  @default(now()) @updatedAt @map("updated_at")
+
+  // --- Relations ---
+  // This profile belongs to one user
+  user      User      @relation(fields: [userId], references: [id])
+  userId    String    @unique // This makes it a 1-to-1 relationship
+  
+  @@map("user_profile")
+}
+
+model Article {
+  id        String    @id @default(uuid())
+  title     String    @db.VarChar(255)
+  slug      String    @unique @db.VarChar(150)
+  content   String    @db.Text
+  createdAt DateTime  @default(now()) @map("created_at")
+  
+  @@map("articles")
+}
+
+model Job {
+  id         String    @id @default(uuid()) // You had UUID and AUTO_INCREMENT, which conflict. UUID is better.
+  slug       String    @unique @db.VarChar(150)
+  title      String    @db.VarChar(100)
+  company    String    @db.VarChar(100)
+  salary     String?   @db.VarChar(50)
+  tech       String    @db.Text // You can store as comma-separated. Or see Prisma's JSON type.
+  applyLink  String    @db.Text @map("apply_link")
+  description String?  @db.Text
+  createdAt  DateTime  @default(now()) @map("created_at")
+  isActive   Boolean   @default(true)
+
+  // --- Relations ---
+  // This job has many applications
+  applications UserApplication[]
+  
+  @@map("jobs")
+}
+
+model UserApplication {
+  id         String    @id @default(uuid())
+  appliedAt  DateTime  @default(now()) @map("applied_at")
+  isApplied  Boolean   @default(false) // Changed from VARCHAR to BOOLEAN. Much cleaner.
+
+  // --- Relations ---
+  // This application belongs to one user
+  user      User      @relation(fields: [userId], references: [id])
+  userId    String
+  
+  // This application is for one job
+  job       Job       @relation(fields: [jobId], references: [id])
+  jobId     String
+  
+  @@map("user_application")
+}
+
+model EmailVerificationToken {
+  id         String    @id @default(uuid())
+  token      String    @unique @db.VarChar(255)
+  expiresAt  DateTime  @map("expires_at")
+  isUsed     Boolean   @default(false)
+
+  // --- Relations ---
+  // This token belongs to one user
+  user      User      @relation(fields: [userId], references: [id])
+  userId    String
+  
+  @@map("email_verification_token")
+}
+
+model PasswordReset {
+  id         String    @id @default(uuid())
+  token      String    @unique @db.VarChar(255)
+  expiresAt  DateTime  @map("expires_at")
+  isUsed     Boolean   @default(false)
+  
+  // --- Relations ---
+  // This token belongs to one user
+  user      User      @relation(fields: [userId], references: [id])
+  userId    String
+
+  @@map("password_reset")
+}

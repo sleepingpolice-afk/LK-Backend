@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "demo@example.com",
+      "password": "demo123",
+      "name": "Demo User"
+    },
+    {
+      "id": 2,
+      "name": "Wesley",
+      "email": "pempekplg3@gmail.com",
+      "password": "$2b$10$/WZbDAVHiX84xBdVtrmB5uP7ShLYH0p5BVnCXMn733l/.henuZwiG",
+      "verified": false,
+      "verificationToken": "b609ef0ae4c8586fcf51835f027b136557e9b7c330703dda3f7ce931fcdc6a96"
+    },
+    {
+      "id": 3,
+      "name": "Wesley2",
+      "email": "popif41731@haotuwu.com",
+      "password": "$2b$10$DH9kvoLPfG5VeYzkOZVbU.B9XgKIwdjP/JmUbVImwHOM8LeD7lRnK",
+      "verified": true,
+      "verificationToken": null
+    }
+  ]
+}
