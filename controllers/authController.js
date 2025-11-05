@@ -71,7 +71,7 @@ const register = async (req, res) => {
     await sgMail.send(msg);
 
     const payload = { userId: user.id, name: name };
-    const accessToken = jwt.sign(payload, ACCESS_TOKEN_SECRET, { expiresIn: '15m' });
+    const accessToken = jwt.sign(payload, ACCESS_TOKEN_SECRET, { expiresIn: '15s' });
     const refreshToken = jwt.sign(payload, REFRESH_TOKEN_SECRET, { expiresIn: '7d' });
     
     res.cookie('refreshToken', refreshToken, {
@@ -176,7 +176,7 @@ const login = async (req, res) => {
   const name = user.profile ? user.profile.username : user.email;
 
   const payload = { userId: user.id, name: name };
-  const accessToken = jwt.sign(payload, ACCESS_TOKEN_SECRET, { expiresIn: '15m' });
+  const accessToken = jwt.sign(payload, ACCESS_TOKEN_SECRET, { expiresIn: '15s' });
   const refreshToken = jwt.sign(payload, REFRESH_TOKEN_SECRET, { expiresIn: '7d' });
 
   res.cookie('refreshToken', refreshToken, {
@@ -226,7 +226,8 @@ const refresh = async (req, res) => {
       return res.status(403).json({ error: 'User no longer exists' });
     }
 
-    const newAccessToken = jwt.sign({ userId: user.id, name: user.name }, ACCESS_TOKEN_SECRET, { expiresIn: '15m' });
+    const name = user.profile ? user.profile.username : user.nameForVerification;
+    const newAccessToken = jwt.sign({ userId: user.id, name: name }, ACCESS_TOKEN_SECRET, { expiresIn: '15s' });
     
     res.json({ accessToken: newAccessToken });
   } catch (err) {
