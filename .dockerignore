@@ -4,12 +4,7 @@ npm-debug.log
 .env.local
 .git
 .gitignore
+README.md
 .vscode
 .idea
-*.md
-.DS_Store
-coverage
-.prisma
-dist
-build
-
+*.log

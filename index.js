@@ -36,6 +36,97 @@ app.get("/health", (req, res) => {
   res.json({ status: "ok", timestamp: new Date().toISOString() });
 });
 
+// ============================================
+// JOB ENDPOINTS
+// ============================================
+
+// GET /api/jobs - Get all jobs
+app.get("/api/jobs", async (req, res) => {
+  try {
+    const { limit = 50, offset = 0, company, tech } = req.query;
+
+    const where = {};
+    if (company) {
+      where.company = company;
+    }
+    if (tech) {
+      where.tech = { hasSome: [tech] };
+    }
+
+    const jobs = await prisma.job.findMany({
+      where,
+      orderBy: { createdAt: "desc" },
+      take: parseInt(limit),
+      skip: parseInt(offset),
+      select: {
+        id: true,
+        slug: true,
+        title: true,
+        company: true,
+        salary: true,
+        tech: true,
+        image: true,
+        applyUrl: true,
+        createdAt: true,
+        analytics: true,
+      },
+    });
+
+    const total = await prisma.job.count({ where });
+
+    res.json({
+      success: true,
+      data: jobs,
+      pagination: {
+        total,
+        limit: parseInt(limit),
+        offset: parseInt(offset),
+      },
+    });
+  } catch (error) {
+    console.error("❌ Error fetching jobs:", error);
+    res.status(500).json({
+      error: "Internal server error",
+      message: process.env.NODE_ENV === "development" ? error.message : undefined,
+    });
+  }
+});
+
+// GET /api/jobs/:slug - Get job by slug
+app.get("/api/jobs/:slug", async (req, res) => {
+  try {
+    const { slug } = req.params;
+
+    const job = await prisma.job.findUnique({
+      where: { slug },
+      include: {
+        analytics: true,
+      },
+    });
+
+    if (!job) {
+      return res.status(404).json({
+        error: "Job not found",
+      });
+    }
+
+    res.json({
+      success: true,
+      data: job,
+    });
+  } catch (error) {
+    console.error("❌ Error fetching job:", error);
+    res.status(500).json({
+      error: "Internal server error",
+      message: process.env.NODE_ENV === "development" ? error.message : undefined,
+    });
+  }
+});
+
+// ============================================
+// CLICK TRACKING ENDPOINTS
+// ============================================
+
 // POST /api/click - Record apply button click
 app.post("/api/click", async (req, res) => {
   try {
@@ -48,19 +139,23 @@ app.post("/api/click", async (req, res) => {
       });
     }
 
+    // Convert jobId to proper types
+    const jobIdInt = parseInt(jobId);
+    const jobIdString = String(jobId);
+
     // Simpan click event ke database
     const clickEvent = await prisma.clickEvent.create({
       data: {
-        jobId,
+        jobId: jobIdString,
         jobName: jobName || "Unknown Job",
       },
     });
 
     // Update job analytics
     await prisma.jobAnalytics.upsert({
-      where: { jobId },
+      where: { jobId: jobIdInt },
       create: {
-        jobId,
+        jobId: jobIdInt,
         totalClicks: 1,
         uniqueUsers: 1, // Simplified: setiap click = 1 user
         lastClickAt: new Date(),
@@ -96,9 +191,10 @@ app.post("/api/click", async (req, res) => {
 app.get("/api/analytics/:jobId", async (req, res) => {
   try {
     const { jobId } = req.params;
+    const jobIdInt = parseInt(jobId);
 
     const analytics = await prisma.jobAnalytics.findUnique({
-      where: { jobId },
+      where: { jobId: jobIdInt },
     });
 
     if (!analytics) {
@@ -113,7 +209,7 @@ app.get("/api/analytics/:jobId", async (req, res) => {
 
     const recentClicks = await prisma.clickEvent.findMany({
       where: {
-        jobId,
+        jobId: String(jobIdInt),
         createdAt: { gte: thirtyDaysAgo },
       },
       orderBy: { createdAt: "desc" },
@@ -129,9 +225,8 @@ app.get("/api/analytics/:jobId", async (req, res) => {
         lastClickAt: analytics.lastClickAt,
         recentClicks: recentClicks.map(click => ({
           id: click.id,
-          userId: click.userId,
+          jobName: click.jobName,
           timestamp: click.createdAt,
-          referrer: click.referrer,
         })),
       },
     });
@@ -173,16 +268,17 @@ app.get("/api/clicks/:jobId", async (req, res) => {
   try {
     const { jobId } = req.params;
     const { limit = 50, offset = 0 } = req.query;
+    const jobIdString = String(jobId);
 
     const clicks = await prisma.clickEvent.findMany({
-      where: { jobId },
+      where: { jobId: jobIdString },
       orderBy: { createdAt: "desc" },
       take: parseInt(limit),
       skip: parseInt(offset),
     });
 
     const total = await prisma.clickEvent.count({
-      where: { jobId },
+      where: { jobId: jobIdString },
     });
 
     res.json({

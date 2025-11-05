@@ -1,0 +1,500 @@
+[
+    {
+      "id": 2,
+      "slug": "frontend-developer-tailored-management",
+      "title": "Frontend Developer",
+      "company": "Tailored Management",
+      "salary": "",
+      "tech": ["HTML", "CSS", "Figma"],
+      "image": "",
+      "applyUrl": "https://www.indeed.com/viewjob?jk=63f008090adda8ab",
+      "markdown": "**Description:**\nProficiency in front-end technologies such as HTML, CSS, and JavaScript is essential. Experience with UI frameworks and libraries like Bootstrap and Material-UI is required. Strong understanding of responsive design and cross-browser compatibility is crucial. Knowledge of UX principles and interaction design is important for creating intuitive and engaging user interfaces. Strong problem-solving and debugging skills are necessary to address design and functionality issues. This role involves leveraging these skills to develop and maintain visually appealing and user-friendly web interfaces.\n\n**Requirements:**\nN/A"
+    },
+    {
+      "id": 3,
+      "slug": "web-developer-gray-media-group",
+      "title": "Web Developer",
+      "company": "Gray Media Group",
+      "salary": "",
+      "tech": ["JavaScript", "HTML", "CSS", "React"],
+      "image": "",
+      "applyUrl": "https://recruiting.ultipro.com/GRA1017GRYT/JobBoard/ae441110-89bd-444d-8ad2-b76c7b9db7a9/OpportunityDetail?opportunityId=48c5a635-102b-4dca-9991-98c300841d8a&sourceId=c95e6de2-72c8-4d3b-8d08-4815cd5cb94c",
+      "markdown": "**Description:**\nGray Media is seeking a talented Web Developer to join our Digital team and help shape the future of local news online. As a key contributor, you will design, build, and maintain highly dynamic websites for all Gray Media news stations using our React-based content management system. Our websites deliver up-to-date local news, video, weather, and more to millions of users across the country, and you will play a crucial role in enhancing the way audiences experience this content every day. This is a remote position.\n\nDuties/Responsibilities include, but are not limited to:\n- Collaborate with our Digital team to design, build, and maintain front-end features within our content management system (CMS).\n- Develop and manage CMS workflows and back-end functionality supporting hundreds of websites.\n- Create and maintain data feeds using formats such as RSS and JSON to support integrations across platforms.\n- Implement features and services by integrating with REST-based APIs.\n- Provide internal support and guidance for CMS users to ensure smooth publishing operations.\n- Stay up-to-date with industry trends, standards, and best practices to incorporate them into our development process.\n- Participate in code reviews, architectural discussions, and sprint planning sessions to drive continuous improvement and innovation.\n\n**Requirements:**\n- Bachelor's degree or equivalent work experience in computer science, software engineering, or a related field.\n- Strong knowledge of modern JavaScript (ES6 and beyond).\n- Proficiency with React.js and experience using state management libraries such as Redux, MobX, or React's Context API.\n- Hands-on experience with version control in a collaborative environment, preferably Git.\n- Familiarity with build tools and bundlers such as Webpack.\n- Solid foundation in web technologies, including HTML, CSS, and vanilla JavaScript."
+    },
+    {
+      "id": 4,
+      "slug": "software-engineer-internship-wealth-com",
+      "title": "Software Engineer Internship",
+      "company": "Wealth.com",
+      "salary": "25-30",
+      "tech": ["React", "JavaScript"],
+      "image": "",
+      "applyUrl": "https://jobs.lever.co/WealthFinancialTechnologies/a4fe7c66-0e2a-4e06-a029-2f70c30a8e0a/",
+      "markdown": "**Description:**\nHelp design, modify, define and implement technology solutions; building modern, architecturally sound components, tools and applications to meet strategic business goals.\nParticipating in an Agile environment, adhering to best practices and collaborating effectively with your teammates.\nHelp to build a React web application.\nResearch and gather documentation to ensure the quality of user documentation; create progress reports.\nImprove system quality by identifying issues and common patterns, and develop standard operating procedures.\nEnhance applications by finding opportunities for improvement, make recommendations and design and implement systems.\n\n**Requirements:**\nCurrently pursuing a Bachelor's degree in Computer Science, Software Development, or other technology-related degree.\nMinimum GPA 3.0.\nSolid understanding of JavaScript, React.\nDemonstrated ability to operate in a team environment.\nGood interpersonal and communication skills.\nPrevious professional exposure to software development.\nPermanent authorization to work in the U.S.\nHours per Week: minimum 20; up to 40.\nInternship period: June 2 - August 15, 2025."
+    },
+    {
+      "id": 5,
+      "slug": "senior-mobile-developer-crypto-com",
+      "title": "Senior Mobile Developer / Mobile Developer (React Native)",
+      "company": "Crypto.com",
+      "salary": "",
+      "tech": ["React Native"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4309928881/",
+      "markdown": "**Description:**\nCollaborate closely with members of tech & product in a cross-functional feature team to develop innovative features for a large global user base.\nAnalyse product requirements and designs provided by product owners, providing valuable feedback based on your expertise in mobile development.\nDeliver high-quality, modularised, and scalable code that is maintainable and testable within reasonable timelines.\nEngage in regular sync-ups with not only your feature team, but also the entire mobile development team, ensuring that your ideas and insights are heard and valued.\n\n**Requirements:**\nMinimum of 2 years of full-time React Native development experience.\nProficiency in JavaScript/TypeScript and React Native framework.\nNative development experience with iOS (Swift) and/or Android (Kotlin) is highly valued.\nUnderstanding of native modules and the ability to bridge between React Native and native code.\nExperience in writing unit tests and E2E tests.\nProficiency in Git and familiarity with branching models.\nStrong problem-solving skills and a passion for continuous learning.\nExcellent communication and collaboration abilities.\nA focus on producing high-quality code and exceptional user experiences."
+    },
+    {
+      "id": 6,
+      "slug": "backend-engineer-intern-kata-ai",
+      "title": "Backend Engineer Intern",
+      "company": "Kata.ai",
+      "salary": "",
+      "tech": ["GitLab CI", "Python", "JavaScript", "TypeScript"],
+      "image": "",
+      "applyUrl": "https://katrecs.kata.ai/7790c4e5-1ac0-4d59-9061-2fbd6a5cb802",
+      "markdown": "**Description:**\nBe a team player, responsible for every task as a team rather than an individual.\nBe a valued member of an autonomous, cross-functional agile team.\nResearch and suggest innovations that can improve Kata Platform.\n\n**Requirements:**\nUnderstanding of asynchronous programming, closures, and types.\nBasic proficiency with Git.\nFamiliarity with TypeScript, Golang, or Python is a strong advantage.\nFoundational knowledge of OOP, data structures, and design patterns.\nFamiliarity with TDD/BDD is a plus.\nExposure to Message Brokers is a plus.\nAwareness of distributed systems is a plus."
+    },
+    {
+      "id": 7,
+      "slug": "senior-backend-engineer-crypto-bibit-id",
+      "title": "Senior Backend Engineer (Crypto)",
+      "company": "Bibit.id",
+      "salary": "",
+      "tech": ["Go (Golang)", "Java", "Python", "RESTful API", "Web3 APIs"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/senior-backend-engineer-crypto-at-bibit-id-4309601267/?originalSubdomain=id",
+      "markdown": "**Description:**\nDesign, develop, and maintain backend services for crypto trading, wallet, and payment systems.\nBuild high-performance APIs for order matching, deposits/withdrawals, and real-time transaction processing.\nImplement secure integrations with blockchain networks, custodians, and payment gateways.\nEnsure system reliability, scalability, and fault tolerance for high-volume crypto transactions.\nCollaborate with product, frontend, and security teams to deliver end-to-end crypto product features.\nWrite clean, tested, and maintainable code following best engineering practices.\nMonitor performance, troubleshoot, and improve backend infrastructure.\nStay up to date with blockchain, crypto, and security best practices.\n\n**Requirements:**\n3+ years of backend engineering experience.\nStrong programming skills in Go / Java / Python.\nDeep knowledge of RESTful API / gRPC, microservices, and event-driven architecture.\nSolid understanding of concurrency, distributed systems, and backend design.\nExperience with RDBMS and NoSQL.\nHands-on experience with blockchain/crypto integration.\nFamiliarity with security best practices.\nExperience with Docker/Kubernetes and cloud platforms.\nStrong problem-solving and ownership mindset."
+    },
+    {
+      "id": 8,
+      "slug": "devops-engineer-i-quillbot",
+      "title": "DevOps Engineer I",
+      "company": "QuillBot",
+      "salary": "",
+      "tech": ["AWS CloudFormation", "Google Cloud (GCP)", "Cloud Storage", "CI/CD", "GitOps"],
+      "image": "",
+      "applyUrl": "https://job-boards.greenhouse.io/quillbot/jobs/7306029",
+      "markdown": "**Description:**\nAssist in managing multiregion and multicloud infrastructure, ensuring resiliency, scalability, and performance.\nSupport infrastructure provisioning and deployments primarily on GCP.\nCollaborate with development teams to design and maintain CI/CD pipelines in GitLab CI.\nWork on Kubernetes cluster management.\nContribute to GitOps-based deployments using ArgoCD.\nHelp automate infrastructure with Terraform.\nMonitor system health and participate in incident response.\nDocument processes and improve operational practices.\n\n**Requirements:**\nBachelor’s degree in Computer Science or related field.\n1+ years of experience in DevOps/SRE roles.\nSolid foundation in Linux/Unix administration.\nHands-on experience with public cloud services.\nUnderstanding of Kubernetes concepts.\nFamiliarity with CI/CD concepts.\nScripting experience with Python, Bash, or Go.\nKnowledge of infrastructure-as-code tools.\nFamiliarity with monitoring tools like Prometheus, Grafana, or ELK.\nAwareness of cloud security best practices."
+    },
+    {
+      "id": 9,
+      "slug": "platform-engineer-intern-mechronix",
+      "title": "Platform Engineer Intern",
+      "company": "Mechronix",
+      "salary": "",
+      "tech": ["CI/CD", "AWS"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4310204112/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=O6q8Z60xwQ6G2agweIOchQ%3D%3D&trackingId=H2x6Mvp7eVv%2BJU1uXZIa3Q%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nUtilize AI and Machine Learning processing of event and log data to identify anomalies and simplify troubleshooting processes.\nEngage with software engineering to define Identity solution requirements.\nDeliver solutions by building environments and application stacks in AWS using CI/CD automation.\nDefine and build health monitoring and dashboards.\nAutomate Identity management processes to increase delivery speed and scalability.\n\n**Requirements:**\nBachelor’s degree in Electrical Engineering preferred.\nDesired class: Sophomore/Junior Fall 2026.\nSkills: Development, Communication, Initiative, Teamwork."
+    },
+    {
+      "id": 10,
+      "slug": "senior-react-engineer-heyo",
+      "title": "Senior React Engineer",
+      "company": "Heyo",
+      "salary": "",
+      "tech": ["React", "JavaScript", "TypeScript", "HTML", "CSS"],
+      "image": "",
+      "applyUrl": "https://careers.heyo.is/36221?source=WeWorkRemotely&utm_source=WeWorkRemotely#apply",
+      "markdown": "**Description:**\nDevelop responsive web applications using React/Next.js and modern frontend technologies.\nCollaborate with the design team to translate UI/UX wireframes.\nImplement reusable components and libraries.\nOptimize applications for performance and scalability.\nEnsure cross-browser compatibility.\nCollaborate with backend developers.\nConduct code reviews.\nStay up-to-date with emerging frontend technologies.\n\n**Requirements:**\nProven React frontend experience.\nProficiency in JavaScript, TypeScript, HTML, CSS.\nExperience with state management tools.\nFamiliarity with RESTful APIs and async programming.\nKnowledge of build tools like Vite or Webpack.\nVersion control experience (Git).\nTesting and TDD experience.\nExcellent problem-solving and communication.\nReact Native/Expo is a plus.\nBachelor’s in CS or related field preferred."
+    },
+    {
+      "id": 11,
+      "slug": "data-analyst-people-tech-tabby",
+      "title": "Data Analyst, People Tech",
+      "company": "Tabby",
+      "salary": "",
+      "tech": ["Python", "HRIS", "SQL"],
+      "image": "",
+      "applyUrl": "https://tabby.pinpointhq.com/en/postings/8d93b4af-c852-4277-bceb-25159c25a447",
+      "markdown": "**Description:**\nBuild and maintain dashboards and reports across the employee lifecycle.\nAnalyze HR data (hiring, attrition, engagement, performance).\nRun ad-hoc analyses and present actionable insights.\nEnsure data quality across HR systems.\nPartner with HR, Finance, and Leadership for workforce planning.\nServe as HR analytics point of contact.\n\n**Requirements:**\n2–4 years in HR analytics or data roles.\nHands-on with HRIS, ATS, DWH (BigQuery), and visualization tools.\nAdvanced SQL and Python.\nStrong spreadsheet and storytelling skills.\nClear communication and insight presentation.\nBonus: experience in startup or fintech environments."
+    },
+    {
+      "id": 12,
+      "slug": "software-development-engineer-in-test-eliassen-group",
+      "title": "Software Development Engineer in Test",
+      "company": "Eliassen Group",
+      "salary": "",
+      "tech": ["gRPC", "Pytest", "React", "Python", "TypeScript"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4311640733/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=WD6PlyPX8WBvV8e4U5Andg%3D%3D&trackingId=gvWuJUPCT2FCNpK3%2BaddPg%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nDesign and implement automated test frameworks across frontend, backend, networking, and infrastructure.\nWrite integration, E2E, and system tests with Pytest, Jest, and Cypress.\nTest REST and gRPC APIs for functionality, security, and performance.\nExecute HIL tests on real hardware.\nWork with PostgreSQL and SQLite for test data validation.\nIntegrate tests into CI/CD pipelines with GitHub Actions and Jenkins.\n\n**Requirements:**\n4+ years in test automation roles.\nStrong in Python and TypeScript.\nExperience with networking and debugging tools.\nHands-on with Pytest, Jest, Cypress.\nExperience testing React/Next.js UIs.\nFamiliar with AWS or cloud testing environments.\nKnowledge of Git and CI/CD workflows."
+    },
+    {
+      "id": 13,
+      "slug": "software-engineer-aditi-consulting",
+      "title": "Software Engineer",
+      "company": "Aditi Consulting",
+      "salary": "$93.85 - $95.65",
+      "tech": ["Machine Learning"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4302072417/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=WD6PlyPX8WBvV8e4U5Andg%3D%3D&trackingId=x5xLbtlDCxXhzVBFSaFSIw%3D%3D",
+      "markdown": "**Description:**\nPreprocessing: converting original datasets into a format usable by mitigation pipelines.\nFiltering: running filtering using Integrity's pipeline.\nPost-processing: consuming filtering results and reintegrating data.\nOptimization: identify process improvements.\n\n**Requirements:**\n2+ years experience preferred for faster onboarding and contribution to FAIR mitigation efforts."
+    },
+    {
+      "id": 14,
+      "slug": "software-engineer-microsoft",
+      "title": "Software Engineer",
+      "company": "Microsoft",
+      "salary": "$84,200 - $165,200",
+      "tech": ["C#", "C++", "C", "Microsoft Azure", "Linux/Unix"],
+      "image": "",
+      "applyUrl": "https://jobs.careers.microsoft.com/us/en/job/1882254/Software-Engineer?jobsource=linkedin&mode=apply&iis=LinkedIn",
+      "markdown": "**Description:**\nWorks with stakeholders to determine user requirements for features.\nContributes to design documentation.\nImplements reusable and maintainable code.\nProvides estimation and planning.\nActs as DRI for monitoring and uptime.\nStays current with developments to improve reliability and scalability.\n\n**Requirements:**\nMaster’s in Computer Science or related field and 1+ year technical experience.\nProficiency in C/C++/C#/Java/JavaScript/Python.\nFamiliarity with Microsoft Azure and tools.\nExperience with Linux, containers, and cloud-native tech.\nKnowledge of networking fundamentals and HPC."
+    },
+    {
+      "id": 15,
+      "slug": "software-engineer-praeses",
+      "title": "Software Engineer",
+      "company": "Praeses",
+      "salary": "",
+      "tech": ["CI/CD"],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4312326044/?alternateChannel=search&eBP=BUDGET_EXHAUSTED_JOB&refId=O6q8Z60xwQ6G2agweIOchQ%3D%3D&trackingId=Z5XArBWDRkqZNb7smUtOTg%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nLead design, development, testing, and delivery of full-stack features.\nTroubleshoot, debug, and enhance existing solutions.\nPerform high-impact code reviews.\nGuide SCRUM ceremonies.\nMentor team members and resolve blockers.\nDrive stakeholder discussions and project planning.\nChampion emerging tools and best practices.\nEnsure application security and maintainability.\nLead design of software solutions.\nExplore and implement suitable technologies.\n\n**Requirements:**\nBachelor’s in Computer Science or related field.\n2+ years in software development.\nExcellent communication skills.\nFamiliar with GitHub/Lab, Jira, SCRUM.\nExperience with modern tools.\nStrong analytical mindset.\nUnderstanding of usability principles.\nPreferred: CUI data handling, defense contracts, Azure CI/CD, Office Suite, Security+ certification."
+    },
+    {
+      "id": 16,
+      "slug": "graduate-software-engineer-entry-level-kaartech",
+      "title": "Graduate Software Engineer (Entry Level)",
+      "company": "KaarTech",
+      "salary": "",
+      "tech": [
+          "SAP"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4314226293/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=5taAGZ6qIxQo1HqgSXaaAw%3D%3D&trackingId=accRwdd4BZM75%2FG1BK1OUQ%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nWe are looking for enthusiastic fresh graduates from the Philippines who are eager to start their careers in SAP (Systems, Applications, and Products in Data Processing) \u2013 one of the world\u2019s most widely used enterprise software platforms. SAP helps companies run their business processes smoothly, from finance to supply chain. Building a career in SAP opens doors to global opportunities and long-term growth.\n\n**Requirements:**\nFresh graduates (preferably IT, Computer Science, Engineering, Management, or related fields)\nStrong interest in learning technology and business processes\nGood communication and willingness to work with global teams\r"
+  },
+  {
+      "id": 17,
+      "slug": "web-developer-zerobounce",
+      "title": "Web Developer",
+      "company": "ZeroBounce",
+      "salary": "",
+      "tech": [
+          "Next.js",
+          "HTML",
+          "CSS",
+          "JavaScript",
+          "React"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4311430502/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=4CWVtoZPv3nlh4EYcweB0A%3D%3D&trackingId=S0kWZ6BrfxPHL48jtXouJQ%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nAssist in the development and maintenance of company websites and web applications.\nCollaborate with senior developers to implement new features and improve existing functionalities.\nParticipate in code reviews and contribute to the optimization of code quality and performance.\nTroubleshoot and debug issues across various browsers and devices to ensure a seamless user experience.\nStay updated with emerging web technologies and best practices to contribute innovative solutions.\r\n\n**Requirements:**\nHands-on experience with Next.js (mandatory) and familiarity with React.\nBachelor\u2019s degree in Computer Science, Information Technology, or a related field.\nProficiency in HTML, CSS, and JavaScript.\nBasic understanding of server-side languages like PHP, Python, or Node.js.\nExperience with version control systems, particularly Git.\nStrong problem-solving skills, attention to detail, and the ability to work collaboratively in a team environment\r"
+  },
+  {
+      "id": 18,
+      "slug": "frontend-developer-hypen-connect",
+      "title": "Frontend Developer",
+      "company": "Hypen Connect",
+      "salary": "",
+      "tech": [
+          "React",
+          "Node.js",
+          "TypeScript",
+          "Web3 APIs"
+      ],
+      "image": "",
+      "applyUrl": "https://job-boards.greenhouse.io/hyphenconnect/jobs/4578712007",
+      "markdown": "**Description:**\nFrontend Development: Design and develop user interfaces, frontend components, and interactive features. Write clean, efficient, and maintainable code.\nResponsive Design: Develop responsive and mobile-friendly interfaces that adapt to different screen sizes and resolutions. Ensure cross-browser compatibility and consistent rendering across multiple devices and platforms.\nBlockchain Integration: Integrate frontend interfaces, including wallet connectivity, transaction processing, and smart contract interactions. Collaborate with backend developers and blockchain engineers to ensure smooth integration and functionality.\nPerformance Optimization: Optimize frontend code and assets for performance and speed. Implement best practices for code bundling, caching, lazy loading, and other optimization techniques to deliver fast and efficient user experiences.\nTesting and Quality Assurance: Develop and execute comprehensive testing strategies, including unit testing, integration testing, and end-to-end testing, to ensure the quality and reliability of frontend code.\nCode Reviews and Best Practices: Conduct code reviews to ensure adherence to coding standards, best practices, and style guidelines. Provide feedback and guidance to junior developers to help them improve their skills and code quality."
+  },
+  {
+      "id": 19,
+      "slug": "junior-frontend-developer-1099-contractor-ryze",
+      "title": "Junior Frontend Developer (1099-Contractor)",
+      "company": "Ryze",
+      "salary": "",
+      "tech": [
+          "HTML",
+          "CSS",
+          "React",
+          "Vue.js",
+          "JavaScript",
+          "Figma",
+          "GitLab CI"
+      ],
+      "image": "",
+      "applyUrl": "https://ryzesuperfoods.wd108.myworkdayjobs.com/Ryze_External_Career_Site/job/Remote---USA/Junior-Frontend-Developer_R-100023?source=Linkedin",
+      "markdown": "**Description:**\nBuild, optimize, and maintain responsive, user-friendly interfaces across RYZE\u2019s web and eCommerce platforms.\n \n\nCollaborate with backend developers (Node.js/Python) to integrate APIs and ensure smooth end-to-end functionality.\n \n\nImplement and maintain frontend components using Vue.js and modern JavaScript frameworks.\n \n\nTranslate Figma designs and wireframes into pixel-perfect, high-performing web pages.\n \n\nOptimize for performance, accessibility, and SEO best practices to ensure fast load times and top-tier UX.\n \n\nSupport A/B testing and conversion optimization initiatives in partnership with the Growth and CRO teams.\n \n\nTroubleshoot and debug UI issues, ensuring cross-browser and device compatibility.\n \n\nContribute to code reviews, documentation, and continuous improvement of frontend architecture.\n \n\nAssist with feature rollouts and QA testing to ensure smooth deployment across environments.\n\n**Requirements:**\nBachelor\u2019s degree in Computer Science or equivalent experience.\n \n\n1\u20132 years of frontend development experience, ideally in eCommerce, consumer goods, or digital retail environments.\n \n\nProficiency in JavaScript, HTML5, CSS3, and modern frameworks such as Vue.js (React experience also valued).\n \n\nExperience working with API integrations, Shopify or similar CMS/eCommerce platforms, and version control (Git).\n \n\nUnderstanding of responsive design, accessibility standards, and cross-browser performance.\n \n\nFamiliarity with Figma or other design collaboration tools.\n \n\nA keen eye for visual detail and a passion for building beautiful, functional web experiences.\n \n\nEagerness to learn, collaborate, and grow in a fast-paced, high-performance engineering team."
+  },
+  {
+      "id": 20,
+      "slug": "ai-interface-engineer-frontend-intern-rets-ai",
+      "title": "AI Interface Engineer (Frontend) \u2014 Intern",
+      "company": "RETS AI",
+      "salary": "20-40 USD Hourly",
+      "tech": [
+          "React",
+          "TypeScript",
+          "Next.js",
+          "Tailwind CSS",
+          "Figma"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4312410944/?alternateChannel=search&eBP=BUDGET_EXHAUSTED_JOB&refId=V3RZOLYz9AT32HHqdigjIg%3D%3D&trackingId=PppZnesCxIPafXso8oFwTw%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Description:**\nTranslate Figma designs into production-quality React interfaces.\n\n\nBuild clean, reusable React components and patterns (state management, composition, accessibility, responsiveness).\n\n\nShip quickly in a fast-paced environment with crisp iterations and tight feedback loops.\n\n\nHandle light backend integration as needed (API wiring, data fetching, basic endpoints).\n\n\nMaintain quality through code reviews, pragmatic testing, and performance checks.\r\n\n**Requirements:**\nProven experience shipping TS or React projects.\n\n\nObsessive attention to detail across layout, polish, and interaction.\n\n\nComfort operating in a very fast environment with clear goals and high demands.\n\n\nStrong communication and ownership over scope, timelines, and trade-offs.\n\n\nBonus: TypeScript, design systems, and component libraries.\r"
+  },
+  {
+      "id": 21,
+      "slug": "software-test-engineer-valzo-soft-solutions",
+      "title": "Software Test Engineer",
+      "company": "Valzo Soft Solutions",
+      "salary": "",
+      "tech": [
+          "TestNG",
+          "Playwright",
+          "Cypress",
+          "RESTful API"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4315829224/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=CEuCs2qnaxtVSjVI%2FKiX8A%3D%3D&trackingId=yA1LktypAcO8ziZ%2Bj1g%2BQQ%3D%3D&trk=d_flagship3_search_srp_jobs&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_jobs%3BZPb9ha1XSG614WNlKTcjJw%3D%3D",
+      "markdown": "**Description:**\nDevelop and execute manual and automated test cases for software applications.\nAnalyst requirements and create detailed, comprehensive, and well-structured test plans.\nIdentify, document, and track defects using bug-tracking tools (e.g., Jira, Bugzilla).\nWork closely with developers and product teams to ensure timely issue resolution.\nPerform regression, functional, integration, and performance testing.\nParticipate in sprint planning, daily stand-ups, and QA review meetings.\nMaintain test environments and contribute to continuous improvement of QA processes.\nEnsure that delivered software meets both functional and non-functional requirements.\n\n**Requirements:**\nBachelor\u2019s degree in Computer Science, Information Technology, or a related field.\n0\u20132 years of experience in software testing (manual or automation).\nBasic understanding of SDLC (Software Development Life Cycle) and STLC (Software Testing Life Cycle).\nFamiliarity with testing tools such as Selenium, Postman, or JUnit.\nKnowledge of bug tracking systems like Jira or Trello.\nStrong analytical, problem-solving, and debugging skills.\nAbility to write clear and concise test documentation.\nUnderstanding of Agile and Scrum methodologies.\nExcellent communication and teamwork abilities.\nExperience with test automation frameworks such as TestNG, Cypress, or Playwright.\nExposure to API testing and RESTful services.\nBasic knowledge of Java, Python, or JavaScript for writing automated test scripts.\nFamiliarity with continuous integration tools (e.g., Jenkins, GitHub Actions).\nUnderstanding of performance testing tools like JMeter or LoadRunner.\nCertification in software testing (e.g., ISTQB Foundation Level) is a plus.\nExperience working in a DevOps or Agile environment."
+  },
+  {
+      "id": 22,
+      "slug": "devops-release-engineer-kelly",
+      "title": "DevOps Release Engineer",
+      "company": "Kelly",
+      "salary": "",
+      "tech": [
+          "Bash",
+          "Powershell",
+          "Python",
+          "REST API",
+          "Linux/Unix"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4315026048/?alternateChannel=search&eBP=BUDGET_EXHAUSTED_JOB&refId=V3RZOLYz9AT32HHqdigjIg%3D%3D&trackingId=VfyJszALPqmHWPGJinX0bg%3D%3D&trk=d_flagship3_search_srp_jobs&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_jobs%3BghMxj%2FoWQ8WsM4mjIP4CKg%3D%3D",
+      "markdown": "**Requirements:**\nCandidates must demonstrate a firm understanding of the following:\nCI/CD Pipelines\nRelease Cycle & Release Requests\nSource Control & Branching: \nBuild Agents\n\n\nNice-to-Haves:\n\nScripting Experience: \nBash\nPowerShell\nPython\nOperating Systems: \nHands-on experience with both Linux and Windows (validated through basic command knowledge)\nAPI Experience: \nREST API calls and integration"
+  },
+    {
+      "id": 23,
+      "slug": "software-engineer-front-end-ge-vernova",
+      "title": "Software Engineer - Front End",
+      "company": "GE Vernova",
+      "salary": "",
+      "tech": [
+        "TypeScript",
+        "JavaScript",
+        "REST API",
+        "Vue.js",
+        "React",
+        "HTML",
+        "CSS"
+      ],
+      "image": "",
+      "applyUrl": "https://careers.gevernova.com/global/en/job/GVXGVWGLOBALR5017158EXTERNALENGLOBAL/Software-Engineer-Front-End?utm_source=linkedin&utm_medium=phenom-feeds",
+      "markdown": "**Job Description:**\n• Collaborate with other software developers, and UX designers in order to build a set of \nreusable components, building a common Design System for all groups in Grid \nengineering to build UI applications\n• Work within a designated scrum team while supporter engineers from other groups \nimplementation applications using Design System. Build UI applications to be used in \ntransmission, distribution and asset management utility domains.\n• Apply principles of SDLC and methodologies like Lean/Agile/XP, CI, Software and \nProduct Security, Scalability, Documentation Practices, refactoring and Testing \nTechniques\n• Writes code that meets standards and delivers desired functionality using the \ntechnology selected for the project\n• Understand performance parameters and assess application performance\n• Work on core data structures and algorithms and implement them using language of \nchoice\n\n**Requirements:**\n• Bachelor's Degree in Computer Science or “STEM” Majors (Science, Technology, \nEngineering and Math) with basic experience.\n• Able to legally work in Mexico.\n• Effective written and oral communication skills in English and Spanish.\n• Experience with web front-end technologies such as typescript/javascript, HTML5, CSS, \nand frameworks like Angular, React, VueJS"
+    },
+    {
+      "id": 24,
+      "slug": "software-engineer-data-revolut",
+      "title": "Software Engineer (Data)",
+      "company": "Revolut",
+      "salary": "",
+      "tech": [
+        "Python",
+        "SQL",
+        "Linux/Unix",
+        "CI/CD",
+        "Docker"
+      ],
+      "image": "",
+      "applyUrl": "https://www.revolut.com/careers/position/d1c0dd89-beea-4b89-9e60-5a9144b641ca/",
+      "markdown": "**Job Description:**\nDesigning, building, and maintaining efficient and reliable data platform, streamlining end-to-end processes and automating workflows\nPartnering with cross-functional teams (product, engineering, data science, analytics) to build and enhance a seamless data platform, translating abstract concepts into practical solutions\nEstablishing and enforcing data standards, maintaining comprehensive documentation, and managing a company-wide data registry\nTraining and supporting users, and communicating platform updates and insights through various channels (dashboards, bots, etc.)\nPlanning and executing organisation-wide platform changes, ensuring consistent best practices for coding, testing, deployment, and maintenance\nLeveraging data to guide all aspects of engineering work, ensuring insight-driven outcomes\n\n**Requirements:**\nBachelor's or Master's degree in Computer Science or a related field, or equivalent practical experience\nProficiency in Python, SQL, and Unix Shell scripting.\nExperience implementing agile software development best practices, including TDD, refactoring, CI/CD, and XP\nDemonstrated experience in custom ETL design, implementation, and maintenance, along with workflow orchestration using tools like Airflow\nExtensive experience working with distributed data processing and query engines (e.g., Trino, Spark, Snowflake, BigQuery)"
+    },
+    {
+      "id": 25,
+      "slug": "data-analyst-phamily",
+      "title": "Data Analyst",
+      "company": "Phamily",
+      "salary": "",
+      "tech": [
+        "Looker"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4306773870/?alternateChannel=search&eBP=NOT_ELIGIBLE_FOR_CHARGING&refId=tL0ky%2FOE6uOYfFVYVM92ig%3D%3D&trackingId=pI%2Btz5GMmE0vZm3hPS3lug%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Job Description:**\nScope, prioritize, and deliver dashboards, reports, and one-pagers to answer stakeholder questions.\nCurate and organize content in Looker: Explores, dashboards, descriptions, and table calculations.\nPartner with Analytics Engineers to define, document, and maintain consistent metric definitions.\nValidate and QA dashboards to ensure data accuracy and build trust with business users. Develop lightweight guides, hold office hours, and train users to increase self-serve adoption.\nHandle PHI with care and follow HIPAA-minded best practices.\n\n**Requirements:**\n2+ years in data analysis, business intelligence, or related roles\nExperience analyzing and presenting data in Looker (consumer/creator level) and spreadsheets.\nStrong ability to translate data into compelling stories and actionable recommendations.\nComfort working in a fast-paced, cross-functional environment.\nNo SQL required (engineering team owns modeling).\nBonus: Familiarity with healthcare metrics (engagement, operations, revenue) or basic experimentation/segmentation concepts."
+    },
+    {
+      "id": 26,
+      "slug": "software-developer-active-github-contributor-mercor",
+      "title": "Software Developer (Active Github Contributor)",
+      "company": "Mercor",
+      "salary": "",
+      "tech": [
+        "Django",
+        "Pytest",
+        "Python"
+      ],
+      "image": "",
+      "applyUrl": "https://work.mercor.com/jobs/list_AAABmemAaWdDQBM_XjVDybH-?referralCode=18918192-839b-4a7f-991b-7252cafff77b&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "markdown": "**Job Description:**\nAnalyze and resolve software issues drawn from large open-source codebases\nWrite, test, and validate code solutions that address specific bugs or system inefficiencies\nImplement and refine APIs, database structures, and backend components supporting AI workflows\nConfigure local development environments to replicate and investigate complex issues\n\n**Requirements:**\n1+ years of professional software engineering experience in a fast-paced or technically demanding environment\nProven contribution history to one or more of the following open-source repositories is a must:\nastropy/astropy\ndjango/django\nmatplotlib/matplotlib\npytest-dev/pytest\nscikit-learn/scikit-learn\nsphinx-doc/sphinx\nsympy/sympy\nAdvanced proficiency in Python, API development, and structured testing\nExcellent analytical, written, and communication skills\nExceptional attention to detail and persistence in debugging complex systems\nResidency in one of the following regions: United States, United Kingdom, Canada, Australia, or New Zealand."
+    },
+    {
+      "id": 27,
+      "slug": "senior-software-engineer-invinsible",
+      "title": "Senior Software Engineer",
+      "company": "Invinsible",
+      "salary": "",
+      "tech": [
+        "Python",
+        "TypeScript",
+        "CI/CD"
+      ],
+      "image": "",
+      "applyUrl": "https://job-boards.eu.greenhouse.io/invisibletech/jobs/4638161101",
+      "markdown": "**Job Description:**\nAs a Senior Software Engineer, you will collaborate with peer engineers in your team to build well-architected, reliable, and user-friendly tools that streamline engineering work built on our platform. Here are some activities you will be expected to perform:\nLead the design and evolution of internal tools that abstract the details of deployment.\nImplement architectural changes to the platform to guarantee security and scalability.\nPartner with engineering teams to drive adoption and support their usage of our tools.\nCollaborate with SRE and Security to manage real-world instances of our platform.\nAuthor documentation to ease onboarding and user-friendliness of the tools we provide\n\n**Requirements:**\n6+ years of software engineering work experience (Ideally previous projects supported engineering users.)\nDemonstrated expertise with Python and Typescript.\nExperience designing web APIs and packaged libraries.\nFluency in DevOps practices and tooling (CI/CD, observability, Infra as code, etc.).\nAbility to strategize across multiple layers of abstraction and reduce complexity."
+    },
+    {
+      "id": 28,
+      "slug": "sr-big-data-engineer-databricks",
+      "title": "Sr. Big Data Engineer",
+      "company": "DataBricks",
+      "salary": "",
+      "tech": [
+        "Databricks",
+        "Python",
+        "Scala"
+      ],
+      "image": "",
+      "applyUrl": "https://www.databricks.com/company/careers/professional-services-operations/sr-big-data-engineer-7968899002",
+      "markdown": "**Job Description:**\nYou will work on a variety of impactful customer technical Big Data projects, which may include building reference architectures, how-to's and production-grade MVPs\nGuide strategic customers as they implement transformational big data projects, 3rd party migrations, including end-to-end design, build and deployment of industry-leading big data and AI applications\nConsult on architecture and design; bootstrap or implement strategic customer projects that lead to a customer's successful understanding, evaluation and adoption of Databricks.\nWork with Engineering and Databricks Customer Support to provide product and implementation feedback and to guide rapid resolution for engagement-specific product and support issues.\n\n**Requirements:**\n10+ years experience with Big Data Technologies such as Apache Spark™, Kafka, Cloud Native and Data Lakes in a customer-facing post-sales, technical architecture or consulting role\n6+ years of experience working on Big Data Architectures independently\nStrong experience working in the Databricks ecosystem\nComfortable writing code in either Python or Scala.\nExperience working across Cloud Platforms (GCP / AWS / Azure)\nDocumentation and white-boarding skills.\nBuild skills in technical areas which support the deployment and integration of Databricks-based solutions to complete customer projects."
+    },
+    {
+      "id": 29,
+      "slug": "software-engineer-swiggy",
+      "title": "Software Engineer",
+      "company": "Swiggy",
+      "salary": "",
+      "tech": [
+        "Java",
+        "Go (Golang)"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4316348401/?alternateChannel=search&eBP=BUDGET_EXHAUSTED_JOB&refId=s5uq5WEOxwNwsKQ%2FcI9pKA%3D%3D&trackingId=%2Fdxg9zNQ9gTmjn8cGjRINw%3D%3D&trk=d_flagship3_search_srp_jobs",
+      "markdown": "**Job Description:**\n- Develop backend solutions using Java and Go to enhance Swiggy's food delivery platform.\n- Optimize existing code to improve Swiggy's system performance and reliability.\n- Collaborate with team to design and launch new features for on-demand logistics.\n- Troubleshoot and debug to maintain Swiggy’s high standards of service delivery.\n- Write unit tests and automate testing processes to ensure code quality.\n- Document code and system processes for future reference and scalability.\n- Ensure timely execution and deployment adhering to Swiggy's delivery schedules.\n\n**Requirements:**\n- Dive into complex coding challenges with Java and Golang expertise.\n- Collaborate on innovative products with immediate integration.\n- Adapt swiftly to evolving tech landscapes.\n- Foster a culture of continuous learning and improvement."
+    },
+    {
+      "id": 30,
+      "slug": "qa-engineer-web3-binance",
+      "title": "QA Engineer (Web3)",
+      "company": "Binance",
+      "salary": "",
+      "tech": [
+        "Java",
+        "MySQL"
+      ],
+      "image": "",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4301605190/?alternateChannel=search&refId=Q70GA8xaJk76%2FzAxAesGyg%3D%3D&trackingId=sKw41Rvs1XWUoXFpIw4TpQ%3D%3D&trk=d_flagship3_search_srp_jobs&lipi=urn%3Ali%3Apage%3Ad_flagship3_search_srp_jobs%3BUH6P%2FTrUSKaC4aYmwFehbg%3D%3D&lici=sKw41Rvs1XWUoXFpIw4TpQ%3D%3D",
+      "markdown": "**Job Description:**\nWork closely with team members to test and deliver high quality products.\nUnderstand business scenarios and tech design, design and develop test cases, and organize test case reviews.\nExecute test cases and identify issues through functional and regression tests.\nIdentify, track bugs to be fixed and make sure delivery on time.\n\n**Requirements:**\nUndergraduate or postgraduate in computer science, software engineering or related fields.\nUnderstanding of software engineering, QA methodologies.\nFamiliar with Java.\nFamiliar with mysql Database.\nStrong analytical and trouble-shooting skills.\nGood communication and collaboration skills in a fast-paced environment.\nFast learner and strong work ethic."
+    },
+    {
+      "id": 31,
+      "slug": "frontend-ai-engineer-studysmarter",
+      "title": "Frontend & AI Engineer (m/f/d)",
+      "company": "StudySmarter",
+      "salary": "",
+      "tech": [
+        "TypeScript",
+        "Angular",
+        "Cypress"
+      ],
+      "image": "",
+      "applyUrl": "https://studysmarter.jobs.personio.de/job/2398619?language=en&display=en",
+      "markdown": "As part of our Frontend team, you’ll make a real impact — from ideation to release. Together, you and your teammates own a significant part of our product and take it to the next level.\n\nWe believe in experimenting, prototyping, failing fast, and constantly improving. You’ll build and shape both customer-facing and developer-facing AI features, ensuring clean, reusable, and scalable code — and introducing the concepts and practices you believe in."
+    },
+    {
+      "id": 32,
+      "slug": "system-engineer-outsourced-ph",
+      "title": "System Engineer",
+      "company": "Outsourced.ph",
+      "salary": "",
+      "tech": [
+        "AWS",
+        "Python",
+        "CI/CD",
+        "GitLab CI",
+        "Kubernetes"
+      ],
+      "image": "",
+      "applyUrl": "https://outsourced.ph/jobs/it-telecomms/systems-engineer-homebased/",
+      "markdown": "Design cloud system based on client's requirement by utilizing cloud services and tools such as AWS, Microsoft Azure or Google Cloud.\nWork on cloudplatform setup, implementation and administration.\nIntegrate or deploy third party projects into system.\nAdministrate, configure and troubleshoot applications in Linux or Windows environment.\n\n**Requirements:**\nGood Diploma/Degree in IT or related fields.\nMinimum 2years' experience designing and configuring any Linux distribution and/or Window servers.\nExperience with system customization and development.\nExperience setting up cloud platform such as AWS, Azure, GCP etc.\nAbilityto communicate value, progress of projects to required stakeholders.\nExperience in one of server-side scripting languages such as Python.\nExperience in DevOps, CI/CD techniques such as GIT, Jenkins, Bamboo, SonarQube is a plus.\nExperience in infrastructure automation tool suchs as Ansible, Terraform is a plus.\nExperience in containerization such as Docker and Kubernetes orchestration is a plus.\nAWS certified solution architect is a plus.\nGCP certified engineer is a plus"
+    },
+    {
+      "id": 33,
+      "slug": "data-analyst-somos",
+      "title": "Data Analyst",
+      "company": "Somos",
+      "salary": "",
+      "tech": [
+        "SQL",
+        "Python"
+      ],
+      "image": "",
+      "applyUrl": "https://recruiting.ultipro.com/SOM1001SOMO/JobBoard/0ceaa0a7-51cb-4208-8eb4-61c3e0efc446/OpportunityDetail?opportunityId=64a06e50-7298-40bc-8e03-86d0b2d948b",
+      "markdown": "Data Collection and Processing\nExtract, transform, and load (ETL) data from internal and external sources.\nValidate datasets to ensure accuracy, completeness, and consistency.\nBuild and maintain automated workflows and scripts for recurring data tasks using SQL.\nData Reporting\nCreate reports using Tableau.\nCommunicate findings and recommendations to stakeholders.\nPrepare and maintain documentation and best practices for data collection and reporting processes.\nData Analysis and Insights\nPerform exploratory data and statistical analyses to uncover trends, patterns, and anomalies.\nDevelop forecasting models and perform hypothesis testing to support outcome.\nCollaborate with stakeholders to interpret data findings and align them with organization’s objectives.\nData Quality Assurance\nValidate data accuracy, completeness, and integrity.\nIdentify and address data quality issues and discrepancies.\nImplement data quality controls and monitoring mechanisms.\nProfessional Growth and Collaboration\n\n**Requirements:**\nBachelor’s degree in Statistics, Mathematics, Computer Science, Economics, or a related quantitative field (or equivalent practical experience).\n5+ years of experience in data analysis, business intelligence, or analytics roles.\nProven experience in data analysis, business intelligence, or a related analytical role.\nProficiency in SQL and at least one data analysis programming language (e.g., Python or R).\nExperience with data visualization and BI tools — Tableau required.\nStrong analytical, critical-thinking, and problem-solving skills, with exceptional attention to detail.\nExperience in statistical analysis, forecasting and predictive modeling techniques.\nExperience designing and maintaining data models, dashboards, and reporting pipelines.\nStrong communication and presentation skills, with the ability to translate complex data insights into actionable recommendations.\nComfortable working both independently and collaboratively in a virtual team environment.\nExcellent time management and ability to complete tasks independently, and within required timeframes.\nHigh level of professionalism, including adhering to confidentiality and neutrality requirements."
+    },
+    {
+      "id": 34,
+      "slug": "data-analyst-luxecon",
+      "title": "Data Analyst",
+      "company": "Luxecon",
+      "salary": "",
+      "tech": [
+        "SQL"
+      ],
+      "image": "",
+      "applyUrl": "https://job-boards.greenhouse.io/luxeconsultsolutionsllc/jobs/4050998009?gh_src=xxf0zcx79us",
+      "markdown": "- Support day-to-day operations and team functions\n- Maintain accuracy and attention to detail in assigned tasks\n- Communicate effectively with team members and clients\n- Adhere to company policies, procedures, and deadlines\n- Take initiative and show flexibility in handling tasks\n- Contribute to a positive and respectful work culture\n\n**Requirements:**\n- High school diploma or equivalent (college degree a plus)\n- Basic computer and communication skills\n- Strong organizational and time management abilities\n- Ability to work independently or as part of a team\n- Adaptable and willing to learn new tools or systems\n- Reliable and responsible work ethic"
+    },
+    {
+      "id": 35,
+      "slug": "software-engineer-intern-domino",
+      "title": "Software Engineer, Intern",
+      "company": "Domino",
+      "salary": "",
+      "tech": [
+        "Python",
+        "Go",
+        "TypeScript",
+        "React"
+      ],
+      "image": "",
+      "applyUrl": "https://app.careerpuck.com/job-board/domino-data-lab/job/7299212?gh_jid=7299212",
+      "markdown": "As a Software Engineer Intern at Domino, you’ll spend 10-12 weeks working alongside talented engineers from all backgrounds to help build the platform that powers how data science is done at some of the world’s largest companies.\n\nOur interns are versatile and eager to learn, contributing across the full stack from backend services and APIs, to frontend features, to integrations with cloud providers like AWS, Azure, and GCP. Throughout your internship, you’ll gain hands-on experience in designing, coding, testing, and delivering features that support real-world enterprise use cases. You’ll work closely with experienced engineers, receive mentorship, and have opportunities to learn new technologies while making a meaningful impact on your team.\n\nAt Domino, we trust our interns to contribute to important and visible projects from the start. You’ll leave the program with practical engineering experience, exposure to scalable enterprise systems, and an understanding of what it means to build software at the intersection of data science and AI/ML.\n\n**Requirements:**\nStrong computer science fundamentals and experience with modern software engineering practices (algorithms, data structures, operating systems, networking, etc.)\nProficiency with one or more of our core technologies: Python, Go, TypeScript, React, GraphQL, Kubernetes, Docker, Postgres, Redis, Kafka.\nExcitement about learning new technologies and contributing to scalable enterprise systems\nGraduating in Spring 2027 or later, currently pursuing a Bachelor’s or Master’s degree in Computer Science or a related field"
+    },
+    {
+      "id": 36,
+      "slug": "data-scientist-ziplines",
+      "title": "Data Scientist",
+      "company": "Ziplines",
+      "salary": "",
+      "tech": [
+        "SQL",
+        "Looker",
+        "Python",
+        "BigQuery"
+      ],
+      "image": "",
+      "applyUrl": "http://jobs.ashbyhq.com/ziplines/5f14fe72-59ae-4779-a5b6-41e87ca1a08f",
+      "markdown": "We believe data is more than numbers—it’s the key to smarter decisions, sharper strategies, and unlocking growth. As the third member of our data team, you will play a pivotal role in scaling our analytics foundation and shaping the company’s data culture.\n\nYou’ll partner with teams across marketing, product, operations, and sales to design scalable data models, uncover actionable insights, and influence strategy at the highest levels. Your work will directly guide decision-making and fuel growth.\n\n**Requirements:**\n3-4 years of experience in data science, analytics, or a related field.\nAdvanced SQL skills and expertise in building scalable data models (ETL infrastructure).\nProficiency with Python for analysis, modeling, and experimentation.\nExperience creating dashboards and visualizations in BI tools (Tableau, Power BI, Looker, or similar).\nExceptional data storytelling and communication skills—you simplify complexity and influence stakeholders at all levels.\nStrong business acumen—you understand how data connects to revenue, customer behavior, and operational efficiency.\nA self-starter mindset; comfortable working in ambiguity and adapting to fast-changing priorities."
+    },
+    {
+      "id": 37,
+      "slug": "solutions-engineer-web3-sei-labs",
+      "title": "Solutions Engineer - Web3",
+      "company": "Sei labs",
+      "salary": "",
+      "tech": [
+        "Web3 APIs",
+        "Web3",
+        "Smart contracts"
+      ],
+      "image": "",
+      "applyUrl": "https://jobs.lever.co/SeiLabs/c4aeab06-c677-4100-9ab0-c82caa17277d",
+      "markdown": "Solution Design & Implementation - Engage and consult with partners of the Sei Network to ensure stable, secure solutions. This includes offering best-practice recommendations, live solution design and discussions, and facilitating discovery conversations to better understand use cases\nTechnical Leadership – Lead complex integration projects, guide cross-functional teams end to end\nClient Engagement – Act as the primary point of contact and build close relationships with our most high profile technical customers. Support them on any issues, inquiries, and escalations\nInnovation – Stay ahead of digital asset trends, blockchain advancements, and evolving financial infrastructure\nCollaborate with the Product and Engineering teams on new features, and assist in identifying and resolving technical issues \nDevelop and maintain strong relationships with Sei Network partners to ensure their seamless integration and continuous support\nProvide technical training and support to customers to ensure they are able to use our products and services effectively\n\n**Requirements:**\n5+ years proven experience as a Solution Architect or similar technical role in the crypto or digital assets space\nAt least 1+ year of supporting EVM specific technical challenges - Ideally in a similar Layer 1 blockchain environment \nExperience partnering with major financial institutions, custodians, or digital asset service providers\nDeep knowledge of crypto and blockchain technology, including Web3, DeFi, and smart contracts\nExcellent problem-solving, communication, and client-facing skills\nPrevious experience in designing high-availability architectures is a plus"
+    }
+  ]
+  

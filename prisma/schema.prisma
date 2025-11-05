@@ -10,6 +10,28 @@ datasource db {
   url      = env("DATABASE_URL")
 }
 
+model Job {
+  id        Int      @id
+  slug      String   @unique
+  title     String
+  company   String
+  salary    String?
+  tech      String[] // Array of technologies
+  image     String?  // URL to company/job image
+  applyUrl  String   @map("apply_url")
+  markdown  String   @db.Text
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  
+  // Relations
+  analytics JobAnalytics?
+  
+  @@index([slug])
+  @@index([company])
+  @@index([createdAt])
+  @@map("jobs")
+}
+
 model ClickEvent {
   id        String   @id @default(cuid())
   jobId     String   @map("job_id")
@@ -23,12 +45,15 @@ model ClickEvent {
 
 model JobAnalytics {
   id            String   @id @default(cuid())
-  jobId         String   @unique @map("job_id")
+  jobId         Int      @unique @map("job_id")
   totalClicks   Int      @default(0) @map("total_clicks")
   uniqueUsers   Int      @default(0) @map("unique_users")
   lastClickAt   DateTime? @map("last_click_at")
   createdAt     DateTime @default(now()) @map("created_at")
   updatedAt     DateTime @updatedAt @map("updated_at")
+  
+  // Relations
+  job           Job      @relation(fields: [jobId], references: [id], onDelete: Cascade)
   
   @@map("job_analytics")
 }

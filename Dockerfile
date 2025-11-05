@@ -16,6 +16,7 @@ RUN pnpm install --frozen-lockfile
 
 # Copy application code
 COPY index.js ./
+COPY data ./data/
 
 # Generate Prisma client
 RUN pnpm prisma:generate
