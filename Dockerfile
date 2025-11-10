@@ -1,32 +1,43 @@
-# Dockerfile untuk LintasKode Backend dengan pnpm
-
-FROM node:20-alpine
-
-# Install pnpm
-RUN npm install -g pnpm
+# Build stage
+FROM node:18-alpine AS builder
 
 WORKDIR /app
 
-# Copy package files dan prisma schema
-COPY package.json pnpm-lock.yaml ./
-COPY prisma ./prisma/
+# Install dependencies
+COPY package.json package-lock.json ./
+COPY prisma ./prisma
+RUN npm ci
 
-# Install all dependencies (including devDependencies untuk Prisma)
-RUN pnpm install --frozen-lockfile
+# Copy source code
+COPY . .
 
-# Copy application code
-COPY index.js ./
-COPY data ./data/
+# Generate Prisma client and build the application
+RUN npm run prisma:generate
+RUN npm run build
 
-# Generate Prisma client
-RUN pnpm prisma:generate
+# Debug: List locations of Prisma-related files
+RUN echo "Searching for Prisma files..." && \
+    find /app -name "*.prisma" -o -path "*prisma*" | sort
 
-# Expose port
+# Debug: Print the entire directory structure to see where the schools.json might be
+RUN echo "Printing directory structure:" && \
+    find /app -type f -name "*.json" | sort && \
+    echo "Complete directory listing:" && \
+    find /app -type f | grep -v "node_modules" | sort
+
+# Prune dev dependencies after build
+RUN npm prune --omit=dev
+
+# Production stage
+FROM node:18-alpine
+
+WORKDIR /app
+
+# Copy application files and production dependencies from builder
+COPY --from=builder /app ./
+
+# Expose the port the app runs on
 EXPOSE 3000
 
-# Health check
-HEALTHCHECK --interval=30s --timeout=3s --start-period=5s --retries=3 \
-  CMD node -e "require('http').get('http://localhost:3000/health', (r) => {process.exit(r.statusCode === 200 ? 0 : 1)})"
-
-# Start application with migration
-CMD ["sh", "-c", "pnpm prisma:deploy && pnpm start"]
+# Command to run the application
+CMD ["npm", "start"]

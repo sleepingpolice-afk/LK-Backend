@@ -1,0 +1,19 @@
+[
+  {
+    "id": 1,
+    "slug": "life-as-a-softeng",
+    "title": "Life as a Software Engineer in LintasKode",
+    "content": "**Description:**\nProficiency in front-end technologies such as HTML, CSS, and JavaScript is essential. Experience with UI frameworks and libraries like Bootstrap and Material-UI is required. Strong understanding of responsive design and cross-browser compatibility is crucial. Knowledge of UX principles and interaction design is important for creating intuitive and engaging user interfaces. Strong problem-solving and debugging skills are necessary to address design and functionality issues. This role involves leveraging these skills to develop and maintain visually appealing and user-friendly web interfaces.\n\n**Requirements:**\nN/A",
+    "created_at": "2024-06-01T10:00:00Z",
+    "contentType": "Lifestyle/Aspirational"
+  },
+  {
+    "id": 2,
+    "slug": "testing",
+    "title": "Testing",
+    "content": "Test 123123\n\n**haha**",
+    "created_at": "2025-10-22T11:28:58.834Z",
+    "contentType": "Success Story"
+  }
+]
+

@@ -32,6 +32,8 @@ model Job {
   @@map("jobs")
 }
 
+
+
 model ClickEvent {
   id        String   @id @default(cuid())
   jobId     String   @map("job_id")
@@ -56,5 +58,20 @@ model JobAnalytics {
   job           Job      @relation(fields: [jobId], references: [id], onDelete: Cascade)
   
   @@map("job_analytics")
+}
+
+model Article {
+  id          Int      @id
+  slug        String   @unique
+  title       String
+  content     String   @db.Text
+  contentType String   @map("content_type")
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+  
+  @@index([slug])
+  @@index([contentType])
+  @@index([createdAt])
+  @@map("articles")
 }
 
