@@ -15,6 +15,7 @@ export const findJobs = (where, { take, skip }) =>
       tech: true,
       image: true,
       applyUrl: true,
+      markdown: true, // lupa ditambahin dro?
       createdAt: true,
       analytics: true,
     },

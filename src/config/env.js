@@ -24,7 +24,7 @@ const parseCorsOrigin = (value) => {
 
 export const env = {
   nodeEnv: process.env.NODE_ENV ?? 'development',
-  port: parseNumber(process.env.PORT, 3000),
+  port: parseNumber(process.env.PORT, 4001),
   corsOrigins: parseCorsOrigin(process.env.CORS_ORIGIN),
   rateLimit: {
     windowMs: parseNumber(process.env.RATE_LIMIT_WINDOW_MS, 15 * 60 * 1000),

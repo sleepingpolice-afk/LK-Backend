@@ -5,31 +5,39 @@
     "type": "module",
     "main": "index.js",
     "scripts": {
-      "dev": "node --watch index.js",
-      "start": "node index.js",
-      "build": "echo 'No build step needed for Node.js app'",
-      "prisma:generate": "prisma generate",
-      "prisma:migrate": "prisma migrate dev",
-      "prisma:deploy": "prisma migrate deploy",
-      "prisma:studio": "prisma studio",
-      "prisma:seed": "node prisma/seed.js",
-      "postinstall": "prisma generate"
+        "dev": "node --watch index.js",
+        "start": "node index.js",
+        "build": "echo 'No build step needed for Node.js app'",
+        "prisma:generate": "prisma generate",
+        "prisma:migrate": "prisma migrate dev",
+        "prisma:deploy": "prisma migrate deploy",
+        "prisma:studio": "prisma studio",
+        "prisma:seed": "node prisma/seed.js",
+        "postinstall": "prisma generate"
     },
     "prisma": {
-      "seed": "node prisma/seed.js"
+        "seed": "node prisma/seed.js"
     },
-    "keywords": ["job-board", "analytics", "click-tracking"],
+    "keywords": [
+        "job-board",
+        "analytics",
+        "click-tracking"
+    ],
     "author": "",
     "license": "MIT",
     "dependencies": {
-      "@prisma/client": "^6.17.1",
-      "cors": "^2.8.5",
-      "dotenv": "^16.4.5",
-      "express": "^4.19.2",
-      "express-rate-limit": "^7.4.0",
-      "helmet": "^7.1.0"
+        "@prisma/client": "^6.17.1",
+        "@sendgrid/mail": "^8.1.6",
+        "bcrypt": "^6.0.0",
+        "cookie-parser": "^1.4.7",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "express-rate-limit": "^7.4.0",
+        "helmet": "^7.1.0",
+        "jsonwebtoken": "^9.0.2"
     },
     "devDependencies": {
-      "prisma": "^6.17.1"
+        "prisma": "^6.19.0"
     }
-  }
+}
